@@ -28,7 +28,7 @@ A web-based platform where students can share skills, connect with other learner
 
 My personal website showcasing my introduction, technical skills, projects, and contact information.
 
-- [Visit My Portfolio](https://nimisharimal.github.io/Mine_portfolio/)
+- [Visit My Portfolio](https://nimisharimal.github.io/index.html/)
 
 ### 📊 GitHub Overview
 
