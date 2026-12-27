@@ -1,14 +1,13 @@
-
 # Hi there, I'm Nimisha Rimal 👋
 
-### 💻 BCA Student | Aspiring Web Developer
+### 💻 BCA Student | Aspiring Full-Stack Web Developer
 
-I'm a BCA student passionate about web development, software development, and learning new technologies. I enjoy building projects, solving problems, and improving my programming skills.
+I'm a BCA student passionate about web development, software development, and exploring new technologies. I enjoy building practical projects, solving problems, and continuously improving my programming skills.
 
-- 🌱 Currently learning **PHP, MySQL, JavaScript, and React**
+- 🌱 Currently learning **React and modern web technologies**
 - 💻 Interested in **Frontend and Backend Development**
-- 🚀 Working on **SkillSync – Student Skill Exchange Platform**
-- 📚 Always exploring new technologies and improving my skills.
+- 🚀 Building **SkillSync – Student Skill Exchange Platform**
+- 📚 Always learning and exploring new technologies.
 
 ### 🛠️ Technologies & Tools
 
@@ -22,12 +21,12 @@ I'm a BCA student passionate about web development, software development, and le
 
 A web-based platform where students can share skills, connect with other learners, exchange knowledge, and schedule learning sessions.
 
-- Technologies: HTML, CSS, JavaScript, Bootstrap, PHP, MySQL
+- **Technologies:** HTML, CSS, JavaScript, Bootstrap, PHP, MySQL
 - [View Project on GitHub](https://github.com/NimishaRimal/SkillSync)
 
 **2. Personal Portfolio**
 
-My personal website showcasing my introduction, skills, projects, and contact information.
+My personal website showcasing my introduction, technical skills, projects, and contact information.
 
 - [Visit My Portfolio](https://nimisharimal.github.io/Mine_portfolio/)
 
@@ -46,4 +45,4 @@ My personal website showcasing my introduction, skills, projects, and contact in
 
 ---
 
-⭐ *"Learning every day, building step by step, and growing as a developer."*
+⭐ *Learning every day, building step by step, and growing as a developer.*
