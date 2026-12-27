@@ -40,7 +40,7 @@ My personal website showcasing my introduction, technical skills, projects, and 
 
 - GitHub: [NimishaRimal](https://github.com/NimishaRimal)
 - LinkedIn: [Connect with me](https://linkedin.com/in/nimisha-rimal-621156333)
-- Portfolio: [Visit Website](https://nimisharimal.github.io/Mine_portfolio/)
+- Portfolio: [Visit Website](https://nimisharimal.github.io/index.html/)
 - Email: [rimalnimisha@gmail.com](mailto:rimalnimisha@gmail.com)
 
 ---
