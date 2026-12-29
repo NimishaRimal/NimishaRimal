@@ -1,4 +1,4 @@
-# Hi there, I'm Nimisha Rimal 👋
+# Hi there, I'm Nimisha Rimal 
 
 ### 💻 BCA Student | Aspiring Full-Stack Web Developer
 
@@ -30,13 +30,13 @@ My personal website showcasing my introduction, technical skills, projects, and 
 
 - [Visit My Portfolio](https://nimisharimal.github.io/index.html/)
 
-### 📊 GitHub Overview
+###  GitHub Overview
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NimishaRimal&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NimishaRimal&layout=compact&theme=tokyonight)
 
-### 📫 Connect With Me
+###  Connect With Me
 
 - GitHub: [NimishaRimal](https://github.com/NimishaRimal)
 - LinkedIn: [Connect with me](https://linkedin.com/in/nimisha-rimal-621156333)
@@ -45,4 +45,4 @@ My personal website showcasing my introduction, technical skills, projects, and 
 
 ---
 
-⭐ *Learning every day, building step by step, and growing as a developer.*
+ *Learning every day, building step by step, and growing as a developer.*
